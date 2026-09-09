@@ -684,7 +684,7 @@ function GetOption($o) {
 	if ($o==='include_path') return $this->IncludePath;
 	if ($o==='render') return $this->Render;
 	if ($o==='methods_allowed') return $this->MethodsAllowed;
-	return $this->meth_Misc_Alert('with GetOption() method','option \''.$o.'\' is not supported.');;
+	return $this->meth_Misc_Alert('with GetOption() method','option \''.$o.'\' is not supported.');
 }
 
 public function ResetVarRef($ToGlobal) {
